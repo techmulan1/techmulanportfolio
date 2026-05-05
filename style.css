@@ -1,0 +1,1078 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+DE+Grund+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Style+Script&family=Zeyada&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Helvetica, sans-serif;
+}
+
+body {
+    background-color: #001427;
+    padding: 0 20px;
+    /* position: relative; */
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+
+}
+
+/* This is the styling of my nav bar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin: auto 0;
+}
+
+.nav-links {
+    outline: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    margin: auto 0;
+    color: #fff;
+}
+
+.nav-links a button {
+    font-size: 15px;
+    border: 1px solid #fff;
+    border-radius: 20px;
+    padding: 10px 20px;
+    text-decoration: none;
+    cursor: pointer;
+    color: #fff;
+    background-color: #001427;
+    transition: 0.3s ease;
+}
+
+.nav-links button:hover {
+    background-color: #FEFEFE;
+    color: #001427;
+}
+
+.nav-img {
+    margin: auto 0;
+    display: flex;
+}
+
+.nav-img img {
+    width: 50px;
+}
+
+/* This si the styling of my hero-section */
+
+#hero-section {
+    height: auto;
+}
+
+/* This is the styling of the marquee tag */
+#marquee {
+    width: 100%;
+    overflow: hidden;
+    background: transparent;
+    position: relative;
+    padding: 20px 0px 0px;
+}
+
+.modern-scroll {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+}
+
+.scroll-content {
+    display: flex;
+    white-space: nowrap;
+    animation: scroll-left 15s linear infinite;
+}
+
+.scroll-content h1 {
+
+    text-transform: uppercase;
+    display: inline-block;
+
+    font-size: 9rem;
+    color: #00a4fe;
+    font-weight: 500;
+}
+
+
+@keyframes scroll-left {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+
+div.abouttext {
+    padding-top: 50px;
+    display: flex;
+    margin: auto 0;
+    width: 100%;
+    justify-content: center;
+
+    span {
+        color: yellow;
+        font-weight: 600;
+        margin: auto 0;
+        transition: color 0.4s ease-in-out, text-shadow 0.4s ease-in-out;
+
+
+    }
+
+    .txtdiv {
+        height: auto;
+        padding-bottom: 0;
+        /* margin-bottom: 0; */
+        /* text-align: center; */
+        margin: auto 0;
+        /* display: flex; */
+        justify-content: center;
+
+        .firstp {
+            padding-bottom: 50px;
+
+        }
+
+    }
+
+
+}
+
+.hover-trigger {
+    cursor: pointer;
+    /* flex-grow: 1; */
+    font-size: 25px;
+    max-width: 900px;
+    font-weight: 400;
+    color: #fff;
+    margin: auto 0;
+    height: auto;
+    /* margin-bottom: 50px; */
+
+}
+
+
+.rightimg {
+    /* flex-shrink: 0; */
+    margin: auto auto;
+    /* display: flex; */
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    filter: drop-shadow(5px 5px 80px yellow);
+
+
+
+
+}
+
+.rightimg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("./assets/techmulanlogo-removebg-preview.png") no-repeat center;
+    background-size: contain;
+    /* filter: drop-shadow(1px 1px 20px yellow); */
+
+    filter: brightness(0) saturate(10%) invert(8%) sepia(14%) saturate(243%) hue-rotate(1deg) brightness(50%) contrast(15%) blur(1px);
+
+    opacity: 0.1;
+    z-index: 1;
+}
+
+
+
+
+
+
+.rightimg img {
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    width: 100%;
+    height: auto;
+    margin: auto auto;
+    position: relative;
+    z-index: 2;
+
+}
+
+.abouttext div:first-child:hover~.rightimg img {
+    opacity: 1;
+    margin: auto 0;
+}
+
+.abouttext div:first-child:hover span {
+    color: #c4a000;
+    opacity: 0.5;
+    /* text-shadow: 0 0 10px rgba(255, 255, 0, 0.5);  */
+}
+
+
+
+
+
+
+div.abouttext2 {
+    display: flex;
+    justify-content: space-between;
+    margin: auto 0;
+
+    p {
+        font-size: 25px;
+        max-width: 900px;
+        font-weight: 400;
+        color: #fff;
+        margin-bottom: 50px;
+
+        span {
+            color: #f5e3a8;
+            font-weight: 600;
+
+        }
+
+    }
+
+
+
+}
+
+.mothercircle {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+div.circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #00a4fe;
+    /* outline: white; */
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin: auto 0;
+
+    small {
+        font-weight: 600;
+        color: yellow;
+    }
+
+}
+
+
+@keyframes bounceVertical {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+
+@keyframes bounceHorizontal {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(20px);
+    }
+}
+
+
+.one,
+.two,
+.three,
+.four,
+.five {
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+.one {
+    animation-name: bounceVertical;
+    animation-delay: 0s;
+}
+
+.two {
+    animation-name: bounceHorizontal;
+    animation-delay: 0.2s;
+}
+
+.three {
+    animation-name: bounceVertical;
+    animation-delay: 0.4s;
+}
+
+.four {
+    animation-name: bounceHorizontal;
+    animation-delay: 0.6s;
+}
+
+.five {
+    animation-name: bounceVertical;
+    animation-delay: 0.8s;
+}
+
+/* Styling the animation around the project box */
+
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+
+.firstbro::after,
+.firstbro::before {
+
+    content: '';
+    position: absolute;
+    height: 450px;
+    width: 355px;
+    background-image: conic-gradient(from var(--angle), transparent 70%, blue);
+    top: 50%;
+    translate: -50% -50%;
+    left: 50%;
+    z-index: -1;
+    padding: 3px;
+    border-radius: 10px;
+    animation: 3s spin linear infinite;
+}
+
+@keyframes spin {
+    from {
+        --angle: 0deg;
+    }
+
+    to {
+        --angle: 360deg;
+    }
+}
+
+.firstbro::before {
+    filter: blur(1.5rem);
+    opacity: 0.5;
+}
+
+.img2 {
+    background-color: #001427;
+    border-radius: 10px;
+    padding: 3vh;
+}
+
+
+.firstbro {
+    border: 1px solid blue;
+    padding: 3vh;
+    border-radius: 10px;
+}
+
+
+
+/* This is the beginning of the styling offf my maiiiinnn secshoonn */
+
+section.myprojects {
+    padding-bottom: 5vh;
+}
+
+
+main .pro-text {
+    margin: 50px 0;
+
+}
+
+main .pro-text h1 {
+    font-weight: 400;
+    font-size: 4rem;
+    color: #fff;
+}
+
+main .img-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 100%;
+    text-align: center;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+    position: relative;
+
+}
+
+main .img-container div {
+    width: 500px;
+    margin: auto auto;
+
+
+    img {
+        width: 100%;
+        margin: auto auto;
+    }
+}
+
+
+main .img-container2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* max-width: 100%; */
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    /* gap: 30px; */
+    margin-bottom: 20px;
+    /* position: relative; */
+
+}
+
+
+
+main .img-container2 div {
+    width: 500px;
+    margin: auto auto;
+
+
+    img {
+        width: 100%;
+        margin: auto auto;
+    }
+}
+
+/*
+main .myprojects p {
+
+    a {
+        text-decoration: none;
+        font-size: 24px;
+        color: #fff;
+        font-weight: 200;
+        transition: 0.3s ease;
+        margin: auto 0;
+
+        i {
+            margin: auto 0;
+        }
+    }
+
+    a:hover {
+        color: #d2a75f;
+
+    }
+
+} */
+
+.myclients hr {
+    display: none;
+}
+
+/* This is the styling of my clients testimonial */
+
+section.myclients {
+    padding-bottom: 15vh;
+}
+
+
+.myclients .clienttext {
+
+    .firstpro {
+        margin: auto auto;
+        text-align: left;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+
+    i {
+        font-size: 5rem;
+        color: yellow;
+    }
+
+    p {
+        color: white;
+        font-size: 24px;
+    }
+
+    b {
+        color: yellow;
+    }
+}
+
+
+
+
+main .myclients p {
+
+    a {
+        text-decoration: none;
+        font-size: 24px;
+        color: yellow;
+        font-weight: 200;
+        transition: 0.3s ease;
+    }
+
+    a:hover {
+        color: #fff;
+    }
+
+}
+
+/* The styling of the animated box that says want cool animation like this? with bubbles */
+
+
+
+section.animate {
+    margin: 0px 0px;
+    width: 100%;
+}
+
+
+/* Styling my whatsapp iconn */
+
+/* WhatsApp Floating Button CSS */
+#whatsapp-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+    background-color: transparent;
+    padding: 30px;
+
+}
+
+#whatsapp-button a img {
+    width: 60px;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 2px 2px 3px #999;
+    transition: transform 0.2s;
+}
+
+#whatsapp-button a img:hover {
+    transform: scale(1.1);
+}
+
+/* This is the styling of my projects section */
+.myprojects .clienttext {
+
+    .firstpro {
+        margin: auto auto;
+        text-align: left;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+
+    i {
+        font-size: 5rem;
+        color: yellow;
+    }
+
+    video {
+        width: 100%;
+        border-radius: 10px;
+        border: 1px double yellow;
+        padding: 2px;
+    }
+
+    b {
+        color: yellow;
+    }
+}
+
+main .myprojects .projectbox p {
+
+
+
+    a {
+        text-decoration: none;
+        font-size: 10px;
+        color: yellow;
+        font-weight: 200;
+        transition: 0.3s ease;
+        margin: auto 0;
+        display: flex;
+        justify-content: center;
+
+        i {
+            font-size: 2rex;
+            margin-left: 5px;
+        }
+    }
+
+    a:hover {
+        color: #fff;
+    }
+
+}
+
+main .myprojects p {
+
+    a {
+        text-decoration: none;
+        font-size: 24px;
+        color: yellow;
+        font-weight: 200;
+        transition: 0.3s ease;
+    }
+
+    a:hover {
+        color: #fff;
+    }
+
+}
+
+
+
+/* This is the styling of my footer */
+footer {
+    height: auto;
+    margin: 5vh auto;
+    display: flex;
+    gap: 3rem;
+}
+
+
+footer div {
+
+
+
+    a {
+        text-decoration: none;
+        font-size: 4rem;
+        color: #fff;
+        transition: 0.3s ease;
+
+    }
+
+    a:hover {
+        color: yellow;
+    }
+
+
+}
+
+/* Styling my 3d element */
+
+
+#container3d {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+    display: block;
+    overflow: hidden;
+    outline: none;
+    border: none;
+}
+
+.myprojects .CTA{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 2rem;
+    margin: auto 0;
+    text-align: center;
+
+    p{
+        margin: auto 0;
+    }
+
+    button{
+        padding: 15px 45px;
+        border-radius: 30px;
+        outline: none;
+        border: none;
+        font-weight: 700;
+        font-size: 1.5rem;
+    }
+} 
+
+
+
+
+
+
+/* This is my styling for smaller phones */
+@media (max-width: 800px) {
+    #name-container {
+        font-size: 2rex;
+        letter-spacing: 0.2rem;
+    }
+
+    body {
+        background-color: #001427;
+        /* margin: auto 10px; */
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav .nav-links a {
+        font-size: 8px;
+    }
+
+    .nav-links a button {
+        padding: 5px 10px;
+        font-size: 8px;
+    }
+
+    marquee h1 {
+        font-size: 8rem;
+
+        font-weight: 400;
+    }
+
+    div.rightimg {
+        display: none;
+    }
+
+    section.myprojects {
+        padding-bottom: 5vh;
+    }
+
+    main .myprojects p {
+
+        a {
+            text-decoration: none;
+            font-size: 12px;
+            color: #fff;
+        }
+
+
+    }
+
+    main .myclients p {
+
+        a {
+            text-decoration: none;
+            font-size: 12px;
+            color: #fff;
+        }
+
+
+    }
+
+    .myclients .clienttext {
+
+
+        i {
+            font-size: 2rem;
+            color: #d2a75f;
+        }
+
+        p {
+            color: white;
+            font-size: 12px;
+        }
+    }
+
+
+    section.myclients {
+        padding-bottom: 5vh;
+    }
+
+    /* This is the styling of my footer */
+    footer {
+        margin: 2vh auto;
+        gap: 1rem;
+    }
+
+
+    footer div {
+
+
+
+        a {
+            font-size: 2rem;
+
+
+        }
+
+
+
+    }
+
+    .firstbro::after,
+    .firstbro::before {
+
+
+        display: none;
+    }
+
+    .firstpro {
+        border: 1px solid blue;
+        padding: 3vh;
+        border-radius: 10px;
+    }
+
+
+
+
+
+
+
+
+
+
+}
+
+@media screen and (min-width: 800px) and (max-width: 1000px) {
+
+    #name-container {
+        font-size: 2rex;
+        letter-spacing: 0.2rem;
+    }
+
+    body {
+        background-color: #001427;
+        margin: auto 40px;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav .nav-links a {
+        font-size: 8px;
+    }
+
+    .nav-links a button {
+        padding: 5px 10px;
+        font-size: 8px;
+    }
+
+    marquee h1 {
+        font-size: 8rem;
+        font-weight: 400;
+    }
+
+    div.rightimg {
+        display: none;
+    }
+
+    section.myprojects {
+        padding-bottom: 5vh;
+    }
+
+    main .img-container div {
+        width: 100%;
+    }
+
+    .myprojects .fa-quote-left {
+        display: none;
+    }
+
+    main .img-container2 {
+        gap: 30px;
+
+
+    }
+
+
+
+
+    main .img-container .img2 {
+        display: block;
+    }
+
+    main .img-container div {
+        display: none;
+
+
+    }
+
+
+    div.circle {
+        width: 70px;
+        height: 70px;
+
+
+        small {
+            font-weight: 600;
+            font-size: 24px;
+        }
+
+
+    }
+
+    section.myprojects {
+        padding-bottom: 8vh;
+    }
+
+
+    main .pro-text {
+        margin: 20px 0;
+
+    }
+
+    main .pro-text h1 {
+        font-weight: 400;
+        font-size: 2rem;
+        color: #fff;
+    }
+
+
+    .firstpro {
+        margin: auto auto;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+    }
+
+    section.myclients {
+        padding-bottom: 5vh;
+    }
+
+    .firstbro::after,
+    .firstbro::before {
+
+
+        display: none;
+    }
+
+    .firstpro {
+        border: 1px solid blue;
+        padding: 3vh;
+        border-radius: 10px;
+    }
+
+
+
+}
+
+
+@media screen and (min-width: 1200px) {
+
+    main .img-container {
+        max-width: 100%;
+        gap: 10px;
+
+        .firstpro {
+            flex: 0 1 calc(33.33% - 40px);
+        }
+
+
+    }
+
+
+
+}
+
+
+@media (max-width: 420px) {
+    marquee h1 {
+        font-size: 3rem;
+
+        font-weight: 300;
+    }
+
+    .firstbro::after,
+    .firstbro::before {
+
+
+        display: none;
+    }
+
+    .firstpro {
+        border: 1px solid blue;
+        padding: 3vh;
+        border-radius: 10px;
+    }
+
+}
+
+@media (max-width: 500px) {
+    marquee h1 {
+        font-size: 5rem;
+
+        font-weight: 300;
+    }
+
+    /* Herooo-sectionn */
+
+    #hero-section p {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    div.abouttext2 {
+        display: flex;
+        justify-content: right;
+        margin-bottom: 50px;
+
+        p {
+
+            margin-bottom: 10px;
+        }
+
+
+    }
+
+    /* Styling my maiinnn sectionn */
+
+    main .pro-text {
+        margin: auto auto 10px auto;
+    }
+
+    main .pro-text h1 {
+        font-size: 1rem;
+    }
+
+    .myclients hr {
+        width: 100%;
+        display: block;
+    }
+
+    .firstbro::after,
+    .firstbro::before {
+
+
+        display: none;
+    }
+
+    .firstpro {
+        border: 1px solid blue;
+        padding: 3vh;
+        border-radius: 10px;
+    }
+
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
